@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  .learn-more-container {
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .code8Button,
+  .code10Button,
+  .code14Button {
+    background-color: green;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  
+  .code8Button:hover,
+  .code10Button:hover,
+  .code14Button:hover {
+    background-color: chartreuse;
+  }
+  
+  .footer {
+    background-color: blueviolet;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 50%;
+    position: absolute;
+  }
+  
+  input[type="radio"] {
+    width: auto;
+    height: auto;
+    display: inline-block;
+    margin-right: 5px;
+  }
+  
